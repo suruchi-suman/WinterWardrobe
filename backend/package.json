@@ -1,17 +1,14 @@
+
 {
-  "name": "backend",
+  "name": "winter-wardrobe-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Serverless backend for WinterWardrobe",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1194.0",
-    "@aws-sdk/lib-dynamodb": "^3.1194.0"
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/lib-dynamodb": "^3.0.0"
   }
 }

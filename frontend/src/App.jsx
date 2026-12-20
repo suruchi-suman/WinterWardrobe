@@ -264,7 +264,7 @@ function Home({ donations, needs }) {
 
         <div className="hero-visual">
           <img
-            src="https://images.unsplash.com/photo-1544923246-77307dd654cb?w=900"
+            src="https://in.pinterest.com/pin/976296025442448075/"
             alt="Warm winter clothing"
           />
           <div className="image-note">

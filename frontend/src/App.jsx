@@ -264,7 +264,7 @@ function Home({ donations, needs }) {
 
         <div className="hero-visual">
           <img
-            src="https://kashmirwholesalebazar.com/product-category/kid-collection/?srsltid=AY6E963OVzfntfeQtLxyvpUOBX-oCZFWb5BOHij2VbX2A8fq0SN4BMBk"
+            src="https://kashmirwholesalebazar.com/wp-content/uploads/2025/03/wttu4rd9ox8-683x1024.jpg"
             alt="Warm winter clothing"
           />
           <div className="image-note">
